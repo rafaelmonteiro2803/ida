@@ -2,15 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://www.institutoaplicado.com.br/</loc>
-    <lastmod>2026-04-09</lastmod>
+    <loc>https://institutoaplicado.com.br/</loc>
+    <lastmod>2026-07-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://www.institutoaplicado.com.br/metodo-atuacao-juridica</loc>
-    <lastmod>2026-05-17</lastmod>
+    <loc>https://institutoaplicado.com.br/metodo-atuacao-juridica.html</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://institutoaplicado.com.br/servidor-publico.html</loc>
+    <lastmod>2026-07-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

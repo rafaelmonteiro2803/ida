@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.institutoaplicado.com.br/sitemap.xml
+Sitemap: https://institutoaplicado.com.br/sitemap.xml
