@@ -706,6 +706,16 @@
     .avatar-float img { width: 58px; height: 58px; object-fit: cover; border-radius: 50%; display: block; }
 
     /* ── Responsive ──────────────────────────────────────────────── */
+    .nav-actions, .nav-links { white-space: nowrap; }
+    @media (max-width: 1290px) {
+      .nav-links { gap: 14px; }
+      .nav-actions a { padding-inline: 14px; }
+    }
+    @media (max-width: 1160px) {
+      .nav-links { display: none; }
+      .nav-actions { margin-left: auto; margin-right: 16px; }
+      .nav-hamburger { display: flex; }
+    }
     @media (max-width: 960px) {
       .site-header { padding: 10px 16px; }
       nav { padding: 0 20px; border-radius: 12px; }
@@ -815,7 +825,7 @@
       </ul>
 
       <div class="nav-actions">
-        <a href="#cursos" class="btn-nav-outline">Ver cursos</a>
+        <a href="https://radar.institutoaplicado.com.br/" class="btn-nav-outline">Entrar no Radar</a>
         <a href="#cursos" class="btn-nav">Ver lançamentos</a>
       </div>
 
@@ -826,6 +836,7 @@
   </header>
 
   <div class="mobile-menu" id="mobile-menu" aria-label="Menu mobile">
+    <a href="https://radar.institutoaplicado.com.br/" onclick="closeMenu()">Entrar no Radar</a>
     <a href="#cursos" onclick="closeMenu()">Cursos</a>
     <a href="#sobre-ida" onclick="closeMenu()">Sobre o IDA</a>
     <a href="#sobre" onclick="closeMenu()">Professor</a>
